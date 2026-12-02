@@ -39,3 +39,10 @@ Does shallower depth-to-water-table predict a higher dry-day flood ratio across 
 *   `/sql`: PostgreSQL pipeline scripts.
 *   `/visuals`: Tableau dashboard screenshots and scatter plots.
 *   `RChiao_F26_CapstonePaper.pdf`: The final written report.
+  
+## 📂 Project Deliverables
+* [View the Tableau Dashboard](Tableau_Dashboard.png)
+* [Read the Written Report](RChiao_F26_CapstonePaper.docx)
+* [View the Executive Presentation](RChiao_F26_ExecSlides.pptx)
+* [Review the Python Code](Capstone_redo.ipynb)
+* [Review the SQL Pipeline](sql_pipeline.sql)
